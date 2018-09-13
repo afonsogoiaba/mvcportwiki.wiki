@@ -8,7 +8,7 @@ Após isso, vamos instalar os pacotes dentro da pasta do projeto:
 
 `npm install ejs -save`
 
-`npm install nodemon -save`
+`npm install -g nodemon`
 
 `npm install consign -save`
 
